@@ -2,7 +2,9 @@
 
 > 天圆地方，我们同在一个星球；心笃人和，我们共爱一方热土。
 
-新华大连网历史档案，保存早期互联网中的大连城市风貌、地方新闻、国际服装节与城市建设资料。
+## 大连网页档案
+
+本档案保存新华网大连站早期网页中的城市风貌、地方新闻、国际服装节与城市建设资料。
 
 [浏览档案目录](index.html) · [下载完整档案](https://github.com/travauxforceees-cloud/Dalian-Historical-Archive/archive/refs/heads/main.zip) · [原站地址](http://www.ln.xinhuanet.com/dalian/index.htm)
 
