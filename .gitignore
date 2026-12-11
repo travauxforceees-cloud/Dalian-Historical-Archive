@@ -1,0 +1,6 @@
+hts-cache/
+hts-log.txt
+*.whtt
+*.hts
+.DS_Store
+Thumbs.db

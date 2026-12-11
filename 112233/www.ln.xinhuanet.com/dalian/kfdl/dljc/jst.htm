@@ -1,0 +1,146 @@
+<html>
+
+
+<!-- Mirrored from http://www.ln.xinhuanet.com/dalian/kfdl/dljc/jst.htm by HTTrack Website Copier/3.x [XR&CO], Fri, 11 Dec 2026 08:00:40 GMT -->
+
+<head>
+<meta charset="UTF-8">
+
+
+<title>金石滩是由国家政府批准设立的中国国家级重点旅游度假区</title>
+<style type="text/css">
+<!--
+.white {  font-family: "宋体"; font-size: 9pt; color: #FFFFFF; text-decoration: none}
+a:hover {  font-family: "宋体"; font-size: 9pt; color: #FFEBD7; text-decoration: none}
+.black {  font-family: "宋体"; font-size: 9pt; color: #000000; text-decoration: none}
+.green {  font-family: "宋体"; font-size: 9pt; color: #095593; text-decoration: none}
+.yellow {  font-family: "宋体"; font-size: 9pt; color: #FFFF33; text-decoration: none}
+-->
+</style>
+<script language="JavaScript1.2" src="layer_obj/layer_obj.js"></script>
+<script
+language="JavaScript">
+  var picture1 = "picturelayer1";
+  var picture2 = "picturelayer2";
+  var shrinkrightpos, outlayer, inlayer;
+
+  // push out the current layer out and push in the selected one in
+  // all layers should have the same size
+  function pushLayer(enterlayer) {
+    // get visible layer
+    for (i = 1; i < layerList.length; i++) {
+      if (isVisible(layerList[i])) {
+	  break;
+      }
+    }
+
+    // if two layers are the same, do nothing
+    if (enterlayer == layerList[i])
+	return false;
+
+    // move the push in layer to the beginning position
+    moveLayer(enterlayer, getLeft(layerList[i]) - getWidth(enterlayer), getTop(layerList[i]));
+    clipLayer(enterlayer, getWidth(enterlayer), 0, getWidth(enterlayer), getHeight(enterlayer));
+    showLayer(enterlayer);
+
+    shrinkrightpos = getWidth(layerList[i]);
+    outlayer = layerList[i];
+    inlayer = enterlayer;
+
+    // call recursive function pushOut()
+    pushOut();
+
+    return false;
+  }
+
+  // Push current out and push the selected in
+  function pushOut() {
+    if (shrinkrightpos > 0) {
+      shrinkrightpos -= 1;
+	clipLayer(outlayer, 0, 0, shrinkrightpos, getHeight(outlayer));
+	moveByLayer(outlayer, 1, 0);
+	clipLayer(inlayer, shrinkrightpos, 0, getWidth(inlayer), getHeight(inlayer));
+	moveByLayer(inlayer, 1, 0);
+	setTimeout("pushOut()", 1);
+    }
+    else
+    {
+      hideLayer(outlayer);
+    }
+  }
+
+</script>
+</head>
+
+<body>
+<div align="center"><div align="center"><center>
+
+<table border="0" width="248" height="173" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="514" height="173" valign="bottom">　<pre><span style="font-size:10.5pt;color:green">
+                    
+
+                                         大自然以她六亿年的精雕细琢
+                                     在黄海之滨，创造了一座神奇的风
+                                     景园。
+                                                        --- 金石滩
+ 
+                                         金石滩是由国家政府批准设立
+                                     的中国国家级重点旅游度假区，这
+                                     里有举世罕见的地质景观和独具一
+　　　　　　　　　　　　　             格的北方海滨风光.区内除高尔夫球
+                                     场外,还有国际游艇俱乐部、森林狩
+                                     猎场、高山滑雪场、星级酒店等一
+                                     系列旅游度假项目。
+
+
+
+
+
+
+
+</pre>
+    <p><script language="JavaScript">
+// creat link layer
+  var l1 = "layer1";
+  content = '<table border=0><tr><td><img src="js2.jpg"></td></tr><tr><td>' +
+		'<a href="#" onmouseover="return pushLayer(picture1);"><font size=2pt>金石滩风景之一</a><p>'+
+		'<a href="#" onmouseover="return pushLayer(picture2);">金石滩风景之二</a><p>' +
+		'</td></tr><tr><td><img src="js3.jpg"></td></tr></table>';
+  createLayer(l1, 0, 0, 100, 300, false, content);
+  setBgColor(l1);
+  moveLayer(l1, 100, 160);
+  showLayer(l1);
+  var content;
+
+  // create picture2 layer
+  content = '<img src="jst4.jpg">';
+  createLayer(picture2, 0, 0, 140, 300, false, content);
+  moveLayer(picture2, getLeft(l1) + getWidth(l1) + 1, 160);
+  clipLayer(picture2, 0, 0, getWidth(picture2), getHeight(picture2));
+  showLayer(picture2);
+
+  // create picture1 layer
+  content = '<img src="jst1.jpg">';
+  createLayer(picture1, 0, 0, 140, 300, false, content);
+  moveLayer(picture1, getLeft(l1) + getWidth(l1) + 1, 160);
+
+  
+
+</script> </td>
+    <td width="16" height="173" valign="bottom"><img src="jst.jpg" width="79" height="448"
+    alt="jst.jpg (38059 bytes)"></td>
+  </tr>
+</table>
+</center></div>
+
+<form action="javascript:window.close();" name align="center">
+  <div align="center"><center><p><font color="#408080">　<input type="button" name="Button"
+  value="关闭窗口" onClick="javascript:window.close();"></font></p>
+  </center></div>
+</form>
+</div>
+</body>
+
+<!-- Mirrored from http://www.ln.xinhuanet.com/dalian/kfdl/dljc/jst.htm by HTTrack Website Copier/3.x [XR&CO], Fri, 11 Dec 2026 08:00:41 GMT -->
+</html>

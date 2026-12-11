@@ -1,0 +1,49 @@
+@charset "UTF-8";
+TD {
+	FONT-SIZE: 12px
+}
+A:link {
+	COLOR: #0000ff; FONT-SIZE: 12px; LINE-HEIGHT: 16px; TEXT-DECORATION: underline
+}
+A:visited {
+	COLOR: #660066; FONT-SIZE: 12px; LINE-HEIGHT: 16px; TEXT-DECORATION: underline
+}
+A:hover {
+	COLOR: #ff0000; FONT-SIZE: 12px; TEXT-DECORATION: underline
+}
+.unnamed1 {
+	FONT-FAMILY: "Arial", "Helvetica", "sans-serif"; FONT-SIZE: 12px
+}
+.white {
+	COLOR: #ffffff; FONT-SIZE: 12px; LINE-HEIGHT: 16px
+}
+.b:link {
+	COLOR: #3366cc; FONT-SIZE: 12px; LINE-HEIGHT: 18px; TEXT-DECORATION: underline
+}
+.b:visited {
+	COLOR: #813f1b; FONT-SIZE: 12px; LINE-HEIGHT: 18px; TEXT-DECORATION: none
+}
+.b:hover {
+	COLOR: #ffa037; FONT-SIZE: 12px; LINE-HEIGHT: 18px; TEXT-DECORATION: underline
+}
+.bk12 {
+	FONT-FAMILY: "宋体"; FONT-SIZE: 12px; LINE-HEIGHT: 12pt; TEXT-DECORATION: none
+}
+.148xg {
+	COLOR: #0000ff; FONT-FAMILY: "宋体"; FONT-SIZE: 14px; LINE-HEIGHT: 14pt; TEXT-DECORATION: underline
+}
+.128dt {
+	COLOR: #9999cc; FONT-FAMILY: "宋体"; FONT-SIZE: 14px; LINE-HEIGHT: 14pt; TEXT-DECORATION: none
+}
+.br14 {
+	COLOR: #592e01; FONT-FAMILY: "宋体"; FONT-SIZE: 14px; LINE-HEIGHT: 14pt; TEXT-DECORATION: none
+}
+.bk12 {
+	BACKGROUND: #fff6e7; FONT-FAMILY: "宋体"; FONT-SIZE: 12px; LINE-HEIGHT: 14pt; TEXT-DECORATION: none
+}
+.black12 {
+	COLOR: #000000; FONT-FAMILY: "宋体"; FONT-SIZE: 12px; LINE-HEIGHT: 12pt; TEXT-DECORATION: none
+}
+.black14 {
+	COLOR: #000000; FONT-FAMILY: "宋体"; FONT-SIZE: 14px; LINE-HEIGHT: 14pt; TEXT-DECORATION: none
+}

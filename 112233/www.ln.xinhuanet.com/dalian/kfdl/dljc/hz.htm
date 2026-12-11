@@ -1,0 +1,133 @@
+<html>
+
+
+<!-- Mirrored from http://www.ln.xinhuanet.com/dalian/kfdl/dljc/hz.htm by HTTrack Website Copier/3.x [XR&CO], Fri, 11 Dec 2026 08:00:39 GMT -->
+
+<head>
+<meta charset="UTF-8">
+
+
+<title>我们坚信</title>
+<style type="text/css">
+<!--
+.white {  font-family: "宋体"; font-size: 11pt; color: #FFFFFF; text-decoration: none}
+a:hover {  font-family: "宋体"; font-size: 11pt; color: #FFEBD7; text-decoration: none}
+.black {  font-family: "宋体"; font-size: 11pt; color: #000000; text-decoration: none}
+.green {  font-family: "宋体"; font-size: 9pt; color: #095593; text-decoration: none}
+.yellow {  font-family: "宋体"; font-size: 9pt; color: #FFFF33; text-decoration: none}
+</style>
+<script language="JavaScript1.2" src="layer_obj/layer_obj.js"></script>
+<script language="JavaScript">
+  var picture1 = "picturelayer1";
+  var picture2 = "picturelayer2";
+  var shrinkrightpos, outlayer, inlayer;
+
+  // push out the current layer out and push in the selected one in
+  // all layers should have the same size
+  function pushLayer(enterlayer) {
+    // get visible layer
+    for (i = 1; i < layerList.length; i++) {
+      if (isVisible(layerList[i])) {
+	  break;
+      }
+    }
+
+    // if two layers are the same, do nothing
+    if (enterlayer == layerList[i])
+	return false;
+
+    // move the push in layer to the beginning position
+    moveLayer(enterlayer, getLeft(layerList[i]) - getWidth(enterlayer), getTop(layerList[i]));
+    clipLayer(enterlayer, getWidth(enterlayer), 0, getWidth(enterlayer), getHeight(enterlayer));
+    showLayer(enterlayer);
+
+    shrinkrightpos = getWidth(layerList[i]);
+    outlayer = layerList[i];
+    inlayer = enterlayer;
+
+    // call recursive function pushOut()
+    pushOut();
+
+    return false;
+  }
+
+  // Push current out and push the selected in
+  function pushOut() {
+    if (shrinkrightpos > 0) {
+      shrinkrightpos -= 1;
+	clipLayer(outlayer, 0, 0, shrinkrightpos, getHeight(outlayer));
+	moveByLayer(outlayer, 1, 0);
+	clipLayer(inlayer, shrinkrightpos, 0, getWidth(inlayer), getHeight(inlayer));
+	moveByLayer(inlayer, 1, 0);
+	setTimeout("pushOut()", 1);
+    }
+    else
+    {
+      hideLayer(outlayer);
+    }
+  }
+
+</script>
+</head>
+
+<body background="img/bg01.gif" background-attachment: fixed>
+<div align="center"><center>
+
+<table border="0" width="248" height="173" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="1033" height="173" valign="bottom">　<pre>
+                    <img
+src="img/hz.jpg" width="167" height="211" alt="hz.jpg (48077 bytes)">
+<span style="font-size:10.5pt",class="black">
+        我们坚信:通过不懈的努力和国内外各界朋友的
+    支持,大连星海会展中心定会跻身于世界先进展览场
+    馆之列,大连市定会跻身于世界展览名城之林。
+
+        we believe that through our effort and the 
+    support from friends at home and abroad,Dalian 
+    Xinghai Convention &amp; Exhibition centre will
+    rank among the world's most advanced and enable 
+    Dalian to be one of the most famous cities in 
+    the world.</span></pre>
+    
+ <script language="JavaScript">
+// creat link layer
+  var l1 = "layer1";
+  content = '<table border=0><tr><td>' +
+		'<a href="#" onmouseover="return pushLayer(picture1);">室外音乐广场</a><p>'+
+		'<a href="#" onmouseover="return pushLayer(picture2);">服装节闭幕式文艺晚会</a><p>' +
+		'</td></tr></table>';
+  createLayer(l1, 0, 0, 100, 300, false, content);
+  setBgColor(l1);
+  moveLayer(l1, 100, 160);
+  showLayer(l1);
+  var content;
+
+  // create picture2 layer
+  content = '<img src="img/hz4.jpg">';
+  createLayer(picture2, 0, 0, 140, 300, false, content);
+  moveLayer(picture2, getLeft(l1) + getWidth(l1) + 1, 160);
+  clipLayer(picture2, 0, 0, getWidth(picture2), getHeight(picture2));
+  showLayer(picture2);
+
+  // create picture1 layer
+  content = '<img src="img/hz3.jpg">';
+  createLayer(picture1, 0, 0, 140, 300, false, content);
+  moveLayer(picture1, getLeft(l1) + getWidth(l1) + 1, 160);
+
+  
+
+</script>
+
+</td>
+  </tr>
+</table><form action="javascript:window.close();" name align="center">
+      <div align="center"><center><p><font color="#408080">　<input type="button" name="Button"
+      value="关闭窗口" onClick="javascript:window.close();"></font></p>
+      </center></div>
+    </form>
+</center></div>
+</body>
+
+<!-- Mirrored from http://www.ln.xinhuanet.com/dalian/kfdl/dljc/hz.htm by HTTrack Website Copier/3.x [XR&CO], Fri, 11 Dec 2026 08:00:40 GMT -->
+</html>

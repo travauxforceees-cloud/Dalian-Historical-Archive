@@ -1,0 +1,2 @@
+document.write(" <font font-size=9pt>版权归属：新华社大连支社信息咨询中心 </font><br>");
+document.write("<a href=\"mailto:Dalain@xinhua.org\"><imgsrc=\"pic/letter.gif\" width=15 height=10 border=0  alt=\"写信给我\"><strong> <font font-size=9pt  face=Arial, Helvetica, sans-serif  color=#005090> Dalian@xinhua.org </strong> </font></a><br>");
